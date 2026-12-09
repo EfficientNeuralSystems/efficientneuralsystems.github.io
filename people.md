@@ -17,7 +17,7 @@ permalink: /people/
 - Paolo Agliati
 - Arne Diehl
 - Constantin Börker
-- Justus Huebotter
+- Justus Hübotter
 - Kees Koenders
 - Dora Gözükara
 - Jesús García Fernández
