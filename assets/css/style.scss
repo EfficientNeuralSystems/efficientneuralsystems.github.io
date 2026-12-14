@@ -1,0 +1,19 @@
+---
+---
+@import "jekyll-theme-minimal";
+
+/* Book-like touch: ink, red rubrics, Garamond. */
+$paper: #fff;
+$ink: #2b1d14;
+$rubric: #a8261c;
+
+body { background: $paper; color: $ink; font-family: "EB Garamond", Georgia, serif; font-size: 17px; }
+h1, h2, h3, h4, h5, h6, strong, header h1 a, .site-nav a.active { color: $ink; }
+h1, h2, h3, h4, h5, h6 { font-family: "EB Garamond", Georgia, serif; font-weight: 600; }
+section h2, a, a:hover { color: $rubric; }
+p.lead { display: flow-root; }
+p.lead::first-letter { float: left; font-size: 3.1em; line-height: .85; color: $rubric; margin: .06em .08em 0 0; }
+
+.people-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px 10px; margin-bottom: 1em; }
+.people-grid figure { width: calc((100% - 60px) / 7); margin: 0; text-align: center; font-size: .8em; line-height: 1.25; }
+.people-grid img { box-sizing: border-box; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; padding: 3px; background: #fbf6ea; border: 1px solid rgba($ink, .45); box-shadow: 0 1px 3px rgba($ink, .2); margin-bottom: 6px; }

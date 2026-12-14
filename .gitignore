@@ -1,1 +1,6 @@
 Claude outputs/
+_site/
+.jekyll-cache/
+.bundle/
+vendor/
+Gemfile.lock

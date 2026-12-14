@@ -29,3 +29,6 @@ plugins:
 
 exclude:
   - SETUP.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

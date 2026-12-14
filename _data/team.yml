@@ -1,0 +1,22 @@
+# People shown on the home page.
+# To add a photo: put the image in assets/img/people/ and add a "photo:" line, e.g.
+#   - name: Nasir Ahmad
+#     photo: /assets/img/people/nasir-ahmad.jpg
+- name: Nasir Ahmad
+  photo: /assets/img/people/nasir-ahmad.jpg
+- name: Joshua Offergeld
+- name: Paolo Agliati
+  photo: /assets/img/people/paolo-agliati.jpg
+- name: Arne Diehl
+  photo: /assets/img/people/arne-diehl.jpg
+- name: Constantin Boerker
+- name: Justus Huebotter
+- name: Kees Koenders
+- name: Dora Gözükara
+  photo: /assets/img/people/dora-gozukara.jpg
+- name: Jesús García Fernández
+- name: Sander Dalm
+  photo: /assets/img/people/sander-dalm.jpg
+- name: John Chidiac
+- name: Andrei Vilcan
+- name: Menno Hahury
