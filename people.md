@@ -16,8 +16,8 @@ permalink: /people/
 - Joshua Offergeld
 - Paolo Agliati
 - Arne Diehl
-- Constantin Boerker
-- Justus Huebotter
+- Constantin Börker
+- Justus Hübotter
 - Kees Koenders
 - Dora Gözükara
 - Jesús García Fernández
